@@ -28,21 +28,25 @@ NERD STUFF: has an initial force of 40g and a bottom-out force of 45g(whatever t
 
 STM32WB5MMG: The brain of the Keyboard
 NERD STUFF: 64 MHz dual-core Cortex-M4 and 32 MHz Cortex-M0+ BLE 5.0/5.4 radio, 1 MB Flash memory, 256 KB SRAM, 68 GPIOs, and chip antenna.
-<img width="238" height="154" alt="Screenshot 2026-12-23 at 19 06 12" src="https://github.com/user-attachments/assets/ac6984b4-d7fc-47b8-9ed1-97df832cc5cc" />:
+
+ <img width="238" height="154" alt="Screenshot 2026-12-23 at 19 06 12" src="https://github.com/user-attachments/assets/ac6984b4-d7fc-47b8-9ed1-97df832cc5cc" />:
 
 DRV5055A2QDBZR: The actual hall effect sensor(I thought it would come pre-installed with the switch, apparently not)
 NERD STUFF:Ratiometric analog Hall sensors (1 per key) that read continuous magnetic field strength for adjustable actuation, Rapid Trigger, and SOCD Snap Tap.
 
-<img width="211" height="211" alt="Screenshot 2026-12-23 at 19 08 02" src="https://github.com/user-attachments/assets/1e4c21f8-9c1a-41ac-9313-8eb71b735310" />
+ <img width="211" height="211" alt="Screenshot 2026-12-23 at 19 08 02" src="https://github.com/user-attachments/assets/1e4c21f8-9c1a-41ac-9313-8eb71b735310" />
 
  CD74HC4067SM96:16-Channel Analog Multiplexers to scan all 70 switches
-<img width="222" height="222" alt="Screenshot 2026-12-23 at 20 46 31" src="https://github.com/user-attachments/assets/f72e88e6-5f4a-4c41-9b95-7d2fc88424c9" />
+
+ <img width="222" height="222" alt="Screenshot 2026-12-23 at 20 46 31" src="https://github.com/user-attachments/assets/f72e88e6-5f4a-4c41-9b95-7d2fc88424c9" />
 
  Contour Side-Printed Keycap Set: Side-Printed Keycap for pressing(ye, no shi sherlock, what else is a keycap used for)
-<img width="514" height="129" alt="Screenshot 2026-12-23 at 20 48 14" src="https://github.com/user-attachments/assets/ad95c84c-ff43-4a2f-ba9a-9b96d89b3d0b" />
+
+ <img width="514" height="129" alt="Screenshot 2026-12-23 at 20 48 14" src="https://github.com/user-attachments/assets/ad95c84c-ff43-4a2f-ba9a-9b96d89b3d0b" />
  
  WorldSemi WS2812B-2020 Addressable RGB LEDs: THE BEST PART, COOL SHINY RGB LIGHT(Very Healthy)
-<img width="363" height="274" alt="Screenshot 2026-12-23 at 20 48 44" src="https://github.com/user-attachments/assets/3716ea4f-11ca-443e-91d9-5d772878b20e" />
+
+ <img width="363" height="274" alt="Screenshot 2026-12-23 at 20 48 44" src="https://github.com/user-attachments/assets/3716ea4f-11ca-443e-91d9-5d772878b20e" />
 
  GoldenMorning 0.91" 128×32 I2C White OLED: OOOooOOO A screen
  
