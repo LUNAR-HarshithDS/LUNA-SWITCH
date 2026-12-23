@@ -1,0 +1,8 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Geon_Lucifer_HE") (type "KiCad") (uri "${KIPRJMOD}/Geon_Lucifer_HE.pretty") (options "") (descr "Geonworks Lucifer HE switch footprints"))
+	(lib (name "luna_board") (type "KiCad") (uri "${KIPRJMOD}/luna_board_kicad/footprints") (options "") (descr "Luna Board footprints"))
+	(lib (name "blackpill") (type "KiCad") (uri "${KIPRJMOD}/kicad_blackpill") (options "") (descr "BlackPill ST-Link footprint"))
+	(lib (name "EMR_Tablet_Grid") (type "KiCad") (uri "${KIPRJMOD}/EMR_Tablet_Grid.pretty") (options "") (descr "EMR drawing tablet coil array"))
+	(lib (name "RGB_LED") (type "KiCad") (uri "${KIPRJMOD}/RGB_LED.pretty") (options "") (descr "Addressable WS2812B-2020 RGB LEDs"))
+)
