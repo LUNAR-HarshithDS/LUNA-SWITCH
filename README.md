@@ -53,9 +53,11 @@ NERD STUFF:Ratiometric analog Hall sensors (1 per key) that read continuous magn
  <img width="342" height="173" alt="Screenshot 2026-12-23 at 20 49 51" src="https://github.com/user-attachments/assets/26ded7e9-ba69-4ccb-871c-611d9840e7c9" />
 
  PTV09A-4020F-B103 10kΩ Potentiameter: FOR SOUND
+ 
  <img width="211" height="225" alt="Screenshot 2026-12-23 at 20 50 36" src="https://github.com/user-attachments/assets/da1e0478-bd4b-47f6-92e9-0c5b2cbc0d8b" />
  
  KKG TK-066 6×6 mm SMD Tactile Switches: Playback buttons, I'm too cool for arrow keys
+ 
  <img width="155" height="119" alt="Screenshot 2026-12-23 at 20 52 02" src="https://github.com/user-attachments/assets/35748b70-0eb7-4c19-8491-fb3f61ac6a00" />
 
 ## Bill of Materials (BOM)
