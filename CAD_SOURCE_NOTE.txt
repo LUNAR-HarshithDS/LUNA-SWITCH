@@ -1,0 +1,7 @@
+Hack Club Fabricate requires BOTH the complete .STEP assembly AND the native CAD source file
+(.f3d, .f3z, .FCStd, or a public Onshape link).
+- Included: LUNA_BOARD_COMPLETE.step (full 3D assembly with PCB, switches, Black Pill, media
+  controls, volume pot, casing, EMR glass plate, and right-side Keyboard_Magnet_Column)
+  and luna_board_keyboard.step (standalone PCB).
+- Action needed before submitting: drop your .f3d / .FCStd source file here OR add your public
+  Onshape link in README.md.
