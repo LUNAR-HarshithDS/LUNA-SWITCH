@@ -64,4 +64,6 @@ NERD STUFF:Ratiometric analog Hall sensors (1 per key) that read continuous magn
 See [`BOM.csv`](BOM.csv) for full itemized pricing, GST/import calculations, and live India distributor links (total **₹22,934 / ~$248.26 USD**, within Hack Club Fabricate Tier 2's $250 limit).
 
 
-Declaration of AI: AI was used in this project to debug, analyse code, and verify whether it would be accepted by fabricate according to their docs
+## Declaration of AI 
+
+AI was used in this project to debug, analyse code, and verify whether it would be accepted by fabricate according to their docs
