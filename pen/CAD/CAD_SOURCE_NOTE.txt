@@ -1,0 +1,4 @@
+Included: luna_pen.step (complete batteryless EMR stylus assembly with tapered barrel, nib,
+ferrite coil, internal 5.6x62mm PCB, 2 side function buttons, and side Pen_Magnet_Column).
+Action needed before submitting to Hack Club Fabricate: add your native CAD source file
+(.f3d, .f3z, .FCStd) here OR include a public Onshape link in README.md.

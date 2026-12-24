@@ -1,0 +1,7 @@
+(version 1)
+(rule "Tablet_FFC_Fanout_Clearance"
+  (condition "A.Reference == 'J_TAB_FFC' || B.Reference == 'J_TAB_FFC'")
+  (constraint clearance (min 0.127mm)))
+(rule "Tablet_Bus_Via_Clearance"
+  (condition "A.Type == 'Via' || B.Type == 'Via'")
+  (constraint clearance (min 0.15mm)))

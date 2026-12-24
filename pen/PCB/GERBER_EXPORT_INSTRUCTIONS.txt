@@ -1,0 +1,6 @@
+To generate gerbers.zip for Hack Club Fabricate (JLCPCB 2-layer, 0.8mm thickness):
+1. Open luna_pen.kicad_pcb in KiCad 9.
+2. File -> Fabrication Outputs -> Gerbers (.gbr)...
+   - Select: F.Cu, B.Cu, F.Paste, F.SilkS, F.Mask, B.Mask, Edge.Cuts.
+   - Click 'Plot', then 'Generate Drill Files...'.
+3. Zip all generated files into gerbers.zip inside this PCB/ folder.
