@@ -1,5 +1,5 @@
 # Luna_SWITCH — Keyboard + EMR Drawing Tablet
-<img width="1338" height="767" alt="3D RENDER" src="https://github.com/user-attachments/assets/f954f73d-63c6-4ce0-b835-e43663f73800" />
+<img width="1013" height="813" alt="Screenshot 2026-12-24 at 19 24 44" src="https://github.com/user-attachments/assets/fa20c4b3-2c62-4115-b36a-4146b2dcadd6" />
 
 
 ## What is this project?
