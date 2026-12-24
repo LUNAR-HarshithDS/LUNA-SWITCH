@@ -1,0 +1,7 @@
+(version 1)
+(rule "STM32WB5MMG_LGA_Clearance"
+  (condition "A.Reference == 'U6' && B.Reference == 'U6'")
+  (constraint clearance (min 0.127mm)))
+(rule "FinePitch_Fanout_Clearance"
+  (condition "A.Reference == 'U6' || B.Reference == 'U6' || A.Reference == 'J_USBC' || B.Reference == 'J_USBC' || A.Reference == 'J_KB_FFC' || B.Reference == 'J_KB_FFC'")
+  (constraint clearance (min 0.127mm)))
