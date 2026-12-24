@@ -15,9 +15,10 @@ using the DRV5055A sensor; I added a potentiometer for volume and three switches
 
 SO i did a couple of things
 
-    I decided that the special feature would be a drawing tablet at the bottom -I created the frame for the keyboard
-    I decided that the keycaps would be Contour Side Printed keycaps from Meckeys
-    I was also thinking of adding a way to make the key bounce back but then i would need to switch the keys so im still exploring
+I decided that the special feature would be a drawing tablet at the bottom -
+I created the frame for the keyboard
+I decided that the keycaps would be Contour Side Printed keycaps from Meckeys
+I was also thinking of adding a way to make the key bounce back but then i would need to switch the keys so im still exploring
 
 
 
