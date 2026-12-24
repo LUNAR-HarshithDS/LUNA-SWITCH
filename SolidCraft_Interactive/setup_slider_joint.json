@@ -1,0 +1,37 @@
+{
+  "commands": [
+    {
+      "command": "file.insert_step",
+      "params": {
+        "path": "/Users/chandana/LUNA_BOARD/submission/keyboard/CAD/SolidCraft_Interactive/1_Keyboard_Chassis_Grounded.step"
+      }
+    },
+    {
+      "command": "file.insert_step",
+      "params": {
+        "path": "/Users/chandana/LUNA_BOARD/submission/keyboard/CAD/SolidCraft_Interactive/2_Tablet_Slide_Drawer.step"
+      }
+    },
+    {
+      "command": "occurrence.ground",
+      "params": {
+        "occurrence": "1_Keyboard_Chassis_Grounded:1",
+        "grounded": true
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "a": "1_Keyboard_Chassis_Grounded:1",
+        "b": "2_Tablet_Slide_Drawer:1",
+        "type": "slider",
+        "name": "Tablet_Drawer_Slide",
+        "at": {
+          "point": [288.616, -242.1, 9.9],
+          "z": [0, -1, 0]
+        },
+        "limits": [[0.0, 128.0]]
+      }
+    }
+  ]
+}
